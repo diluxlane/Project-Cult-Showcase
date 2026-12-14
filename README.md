@@ -18,6 +18,10 @@ The original is a hand-written static site: plain HTML, CSS and JavaScript drive
 - /policy — the statement page
 - 404
 
+## Media weight
+
+Every clip ships in bands: phones get a 640-pixel encode at about a third of the original bitrate, large screens get the original encode, and each clip has a poster frame so nothing flashes empty. On a 390-pixel phone the video payload drops from 9.7 MB to 4.0 MB; on a 1470-pixel screen it is unchanged.
+
 ## Credits
 
 - Inspired by cult — project://cult, Miami / Moscow
